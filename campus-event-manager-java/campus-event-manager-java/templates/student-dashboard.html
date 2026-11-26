@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My dashboard - CampusConnect</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="student-dashboard">
+  <header id="navbar"></header>
+  <main class="container">
+    <h1 id="welcome">Student dashboard</h1>
+    <div id="message" class="message hidden"></div>
+
+    <div class="stats">
+      <div class="stat"><span class="stat-number" id="stat-available">0</span><span>Events available</span></div>
+      <div class="stat"><span class="stat-number" id="stat-rsvps">0</span><span>My RSVPs</span></div>
+      <div class="stat"><span class="stat-number" id="stat-upcoming">0</span><span>Upcoming</span></div>
+    </div>
+
+    <div class="section-head">
+      <h2>My events</h2>
+      <a href="/" class="btn btn-light">Browse more events</a>
+    </div>
+    <div id="my-events" class="list"></div>
+    <div id="empty-state" class="empty hidden">
+      <h3>You haven't RSVP'd to anything yet</h3>
+      <p>Find an event you like and press RSVP.</p>
+      <a href="/" class="btn btn-primary">Browse events</a>
+    </div>
+  </main>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

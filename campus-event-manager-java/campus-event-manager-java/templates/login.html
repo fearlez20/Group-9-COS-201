@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student login - CampusConnect</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="login">
+  <header id="navbar"></header>
+  <main class="container narrow">
+    <div class="panel">
+      <h1>Student login</h1>
+      <p class="muted">Log in to RSVP and see your dashboard.</p>
+      <div id="message" class="message hidden"></div>
+      <form id="login-form">
+        <label>Email <input type="email" id="email" required></label>
+        <label>Password <input type="password" id="password" required></label>
+        <button type="submit" class="btn btn-primary full">Log in</button>
+      </form>
+      <p class="muted center">New here? <a href="/register">Create an account</a></p>
+      <p class="muted center">Are you an administrator? <a href="/admin/login">Admin login</a></p>
+    </div>
+  </main>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

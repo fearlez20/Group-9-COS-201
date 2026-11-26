@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin login - CampusConnect</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="admin-login">
+  <header id="navbar"></header>
+  <main class="container narrow">
+    <div class="panel">
+      <h1>Admin login</h1>
+      <p class="muted">For event organisers and staff only.</p>
+      <div id="message" class="message hidden"></div>
+      <form id="admin-login-form">
+        <label>Email <input type="email" id="email" required></label>
+        <label>Password <input type="password" id="password" required></label>
+        <button type="submit" class="btn btn-primary full">Log in as admin</button>
+      </form>
+      <p class="muted center"><a href="/login">Back to student login</a></p>
+    </div>
+  </main>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

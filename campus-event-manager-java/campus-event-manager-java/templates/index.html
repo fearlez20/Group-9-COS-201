@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusConnect - Events</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="home">
+  <header id="navbar"></header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Find what's happening on campus</h1>
+      <p>Browse upcoming events, RSVP in one click and keep track of your plans.</p>
+      <form id="search-form" class="search-bar">
+        <input type="text" id="search-input" placeholder="Search by event title, category or location">
+        <button type="submit" class="btn btn-accent">Search</button>
+      </form>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="category-chips" class="chips"></div>
+
+    <div class="filters">
+      <label>Category
+        <select id="filter-category"><option value="">All categories</option></select>
+      </label>
+      <label>Date
+        <input type="date" id="filter-date">
+      </label>
+      <label class="checkbox">
+        <input type="checkbox" id="filter-upcoming" checked> Upcoming only
+      </label>
+      <button type="button" id="clear-filters" class="btn btn-light">Clear filters</button>
+    </div>
+
+    <h2 id="results-title">Upcoming events</h2>
+    <div id="events-grid" class="grid"></div>
+    <div id="empty-state" class="empty hidden">
+      <h3>No events found</h3>
+      <p>Try a different search or clear the filters.</p>
+    </div>
+  </main>
+
+  <footer class="footer">CampusConnect &copy; 2026 - a student project</footer>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

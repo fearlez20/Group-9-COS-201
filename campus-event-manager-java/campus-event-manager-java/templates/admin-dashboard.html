@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin dashboard - CampusConnect</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="admin-dashboard">
+  <header id="navbar"></header>
+  <main class="container">
+    <div class="section-head">
+      <h1>Admin dashboard</h1>
+      <button id="new-event-btn" class="btn btn-primary">+ New event</button>
+    </div>
+    <div id="message" class="message hidden"></div>
+
+    <div class="stats four">
+      <div class="stat"><span class="stat-number" id="stat-events">0</span><span>Total events</span></div>
+      <div class="stat"><span class="stat-number" id="stat-students">0</span><span>Total students</span></div>
+      <div class="stat"><span class="stat-number" id="stat-rsvps">0</span><span>Total RSVPs</span></div>
+      <div class="stat"><span class="stat-number" id="stat-upcoming">0</span><span>Upcoming events</span></div>
+    </div>
+
+    <h2>All events</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Event</th><th>Date</th><th>Attendees</th><th>Actions</th></tr></thead>
+        <tbody id="events-table"></tbody>
+      </table>
+    </div>
+
+    <section id="attendees-panel" class="panel hidden">
+      <div class="section-head">
+        <h2 id="attendees-title">Attendees</h2>
+        <button id="close-attendees" class="btn btn-light">Close</button>
+      </div>
+      <p id="attendees-total" class="muted"></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Student name</th><th>Student ID</th><th>Email</th><th>RSVP status</th></tr></thead>
+          <tbody id="attendees-table"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- The pop-up form used for both creating and editing an event -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <h2 id="modal-title">New event</h2>
+      <div id="form-message" class="message hidden"></div>
+      <form id="event-form">
+        <label>Event title <input type="text" id="f-title" required></label>
+        <div class="two-col">
+          <label>Category <select id="f-category" required></select></label>
+          <label>Maximum attendees (optional) <input type="number" id="f-max" min="1"></label>
+        </div>
+        <div class="two-col">
+          <label>Date <input type="date" id="f-date" required></label>
+          <label>Time <input type="time" id="f-time" required></label>
+        </div>
+        <label>Location <input type="text" id="f-location" required></label>
+        <label>Organizer <input type="text" id="f-organizer" required></label>
+        <label>Description <textarea id="f-description" rows="4" required></textarea></label>
+        <div class="form-buttons">
+          <button type="button" id="cancel-modal" class="btn btn-light">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save event</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
